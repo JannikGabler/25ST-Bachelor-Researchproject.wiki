@@ -284,8 +284,8 @@ runs_for_component_execution_time_measurements=1
 ```
 
 ### Plots
-<img width="1484" height="887" alt="plot interpolant plotter" src="https://github.com/user-attachments/assets/3207e0ed-036a-490c-9411-0b0137d0097c" />
-<img width="1483" height="887" alt="plot absolute error plotter" src="https://github.com/user-attachments/assets/b66b7385-4dd2-4f63-b2c2-4652ad5194a8" />
+<img width="1000" height="600" alt="plot interpolant plotter" src="https://github.com/user-attachments/assets/3207e0ed-036a-490c-9411-0b0137d0097c" />
+<img width="1000" height="600" alt="plot absolute error plotter" src="https://github.com/user-attachments/assets/b66b7385-4dd2-4f63-b2c2-4652ad5194a8" />
 
 
 
