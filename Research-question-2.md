@@ -1,0 +1,1 @@
+Research question 2: "Which difference does float16 versus bfloat16 make?"
