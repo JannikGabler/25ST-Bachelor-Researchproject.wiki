@@ -288,8 +288,8 @@ runs_for_component_execution_time_measurements=1
 ```
 
 ### Plots
-<img width="1541" height="887" alt="plot interpolant plotter" src="https://github.com/user-attachments/assets/90d97d42-88ec-41c3-81b0-074915989e80" />
-<img width="1542" height="887" alt="plot absolute error plotter" src="https://github.com/user-attachments/assets/6705f8a7-563f-4090-8dba-782dbf3fd1e4" />
+<img width="1000" height="600" alt="plot interpolant plotter" src="https://github.com/user-attachments/assets/90d97d42-88ec-41c3-81b0-074915989e80" />
+<img width="1000" height="600" alt="plot absolute error plotter" src="https://github.com/user-attachments/assets/6705f8a7-563f-4090-8dba-782dbf3fd1e4" />
 
 
 
@@ -636,7 +636,7 @@ runs_for_component_execution_time_measurements=1
 ```
 
 ### Plots
-<img width="1541" height="887" alt="plot interpolant plotter" src="https://github.com/user-attachments/assets/83de00ed-a8de-4d92-bc49-1c7018fbd290" />
-<img width="1542" height="887" alt="plot absolute error plotter" src="https://github.com/user-attachments/assets/20d844e7-61de-4243-bc7b-3f4f3011ec15" />
+<img width="1000" height="600" alt="plot interpolant plotter" src="https://github.com/user-attachments/assets/83de00ed-a8de-4d92-bc49-1c7018fbd290" />
+<img width="1000" height="600" alt="plot absolute error plotter" src="https://github.com/user-attachments/assets/20d844e7-61de-4243-bc7b-3f4f3011ec15" />
 
 
