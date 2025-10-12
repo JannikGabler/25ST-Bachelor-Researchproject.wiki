@@ -1,0 +1,1 @@
+Research question 3: "How well does interpolation with 16 bit floating points work with different types of interpolation nodes?"
