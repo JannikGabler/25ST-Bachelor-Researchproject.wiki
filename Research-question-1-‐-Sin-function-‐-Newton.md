@@ -267,6 +267,10 @@ runs_for_component_execution_time_measurements=1
 ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
 ```
 
+### Plots
+<img width="1000" height="600" alt="RQ1 - Sin - Newton - float32 - 1" src="https://github.com/user-attachments/assets/2108369b-9c24-4825-992d-b19d3e03ebdf" />
+<img width="1000" height="600" alt="RQ1 - Sin - Newton - float32 - 2" src="https://github.com/user-attachments/assets/2d445706-179d-4d3f-8aa4-1b051b8f5e3b" />
+
 
 
 ## float32
@@ -621,3 +625,8 @@ runs_for_component_execution_time_measurements=1
 │ +-------+----------------------------------------------------------------------------------------+                                                                                                                               │
 ╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
 ```
+
+### Plots
+<img width="1000" height="600" alt="RQ1 - Sin - Newton - float16 - 1" src="https://github.com/user-attachments/assets/1a61e9c9-7819-4d7c-8f67-90f4e47b4d7c" />
+<img width="1000" height="600" alt="RQ1 - Sin - Newton - float16 - 2" src="https://github.com/user-attachments/assets/261565d0-f013-4c6c-aa48-96dc6ba2ac0b" />
+
