@@ -1,0 +1,1 @@
+Research question 1: "How does the reduction to 16 bit floating point numbers qualitatively affect the interpolation compared to 32 bit?"
