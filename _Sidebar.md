@@ -1,7 +1,7 @@
 * Usage
 * Internal functioning
 * [Research](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research)
-  * [Research question 1](url)
-  * [Research question 2](url)
-  * [Research question 3](url)
-  * [Research question 4](url)
+  * [Research question 1](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-1)
+  * [Research question 2](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-2)
+  * [Research question 3](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-3)
+  * [Research question 4](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-4)
