@@ -1,1 +1,1 @@
-Research question 1: "How does the reduction to 16 bit floating point numbers qualitatively affect the interpolation compared to 32 bit?"
+Research question 1: "How does reducing the precision from \texttt{float32} to \texttt{float16} affect the numerical behavior of interpolation?"
