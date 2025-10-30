@@ -1,4 +1,4 @@
-* Usage
+* [Usage](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Usage)
 * Internal functioning
 * [Research](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research)
   * [Research question 1](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-1)
