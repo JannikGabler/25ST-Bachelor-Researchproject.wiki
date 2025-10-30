@@ -2574,5 +2574,3 @@ runs_for_component_execution_time_measurements=1
 |                                                                                                                                                                                                                                            |
 | Initialization time: 0.003 ms                                                                                                                                                                                                              |
 | Execution time: 0.010 ms       
-
-a
