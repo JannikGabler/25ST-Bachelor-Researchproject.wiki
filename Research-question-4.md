@@ -1,1 +1,1 @@
-Research question 4: "Which computation phases in the interpolation methods suffer drastically from a reduction to 16 bit floating points? Can we specifically use float32 for some calculation phases in a float16 environment to improve interpolation quality?"
+Research question 4: "Which computational phases within interpolation methods are most sensitive to reduced precision, and can mixed-precision approaches mitigate these effects?"
