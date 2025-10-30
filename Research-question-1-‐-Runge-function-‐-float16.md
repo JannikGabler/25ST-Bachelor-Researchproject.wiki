@@ -1208,7 +1208,7 @@ runs_for_component_execution_time_measurements=1
 
 
 
-### Opt. Barycentric formula 2
+# Opt. Barycentric formula 2
 
 ## float16
 
