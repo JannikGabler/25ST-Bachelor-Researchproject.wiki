@@ -7,7 +7,7 @@
       * Aitken-Neville (poly.)
       * Barycentric formula 1
       * Barycentric formula 2
-      * Optimized Barycentric formula 2
+      * Opt. Barycentric formula 2
     * Runge function
   * [Research question 2](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-2)
   * [Research question 3](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-3)
