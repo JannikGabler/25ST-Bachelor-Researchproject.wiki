@@ -1,1 +1,1 @@
-Research question 1: "How does reducing the precision from float32 to `float16` affect the numerical behavior of interpolation?"
+Research question 1: "How does reducing the precision from float32 to float16 affect the numerical behavior of interpolation?"
