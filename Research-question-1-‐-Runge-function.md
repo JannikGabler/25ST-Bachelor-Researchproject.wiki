@@ -292,6 +292,10 @@ runs_for_component_execution_time_measurements=1
 ```
 
 ### Plots
+<img width="1000" height="600" alt="plot interpolant plotter" src="https://github.com/user-attachments/assets/3a3fd8f8-bd14-4890-8e6c-4245d1e7d2d7" />
+<img width="1000" height="600" alt="plot absolute error plotter" src="https://github.com/user-attachments/assets/3a39ddda-7f44-47d2-ac1a-662e815c0759" />
+<img width="1000" height="600" alt="plot absolute round off error plotter" src="https://github.com/user-attachments/assets/e7582df1-7aca-41da-a4f4-0523b3912a31" />
+
 
 
 ## float32
@@ -630,6 +634,9 @@ runs_for_component_execution_time_measurements=1
 ```
 
 ### Plots
+<img width="1000" height="600" alt="plot interpolant plotter" src="https://github.com/user-attachments/assets/0528be26-8f32-481a-919b-b2c5134b2372" />
+<img width="1000" height="600" alt="plot absolute error plotter" src="https://github.com/user-attachments/assets/3170d664-a7a7-4214-86d5-655ebda39d62" />
+<img width="1000" height="600" alt="plot absolute round off error plotter" src="https://github.com/user-attachments/assets/ff9ebc84-0ad2-4eb9-a760-1de4f529b533" />
 
 
 
