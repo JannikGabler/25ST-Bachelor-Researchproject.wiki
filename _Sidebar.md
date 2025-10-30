@@ -18,6 +18,6 @@
     * [Chebyshev 1 - float32](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-3-%E2%80%90-Chebyshev-1-%E2%80%90-float32)
   * [Research question 4](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-4)
     * [Newton](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-4-%E2%80%90-Newton)
-    * [Aitken-Neville]
+    * [Aitken-Neville](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-4-%E2%80%90-Aitken%E2%80%90Neville)
     * [Barycentric formula 1]
     * [Barycentric formula 2]
