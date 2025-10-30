@@ -1,1 +1,1 @@
-Research question 2: "Which difference does float16 versus bfloat16 make?"
+Research question 2: "How do float16 and bfloat16 differ in practice?"
