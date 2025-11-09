@@ -30,3 +30,6 @@ The PipelineBuilder is responsible for building the pipeline’s internal struct
 It interprets the configuration’s component definitions and dependencies and creates the corresponding directed acyclic graph (DAG) of interconnected components.
 
 # Pipeline Manager
+
+The Pipeline Manager is responsible for executing the pipeline that was constructed by the Pipeline Builder. It manages the order of execution based on the directed acyclic graph (DAG) defined in the pipeline configuration, ensuring that each component is executed only after all its dependencies have completed.
+During execution, the manager initializes each component, validates pre- and post-conditions, measures execution times, and collects component outputs and plots. It can execute all components at once or step through them individually, while maintaining detailed execution reports for each component.
