@@ -31,5 +31,4 @@ It interprets the configuration’s component definitions and dependencies and c
 
 # Pipeline Manager
 
-The Pipeline Manager is responsible for executing the pipeline that was constructed by the Pipeline Builder. It manages the order of execution based on the directed acyclic graph (DAG) defined in the pipeline configuration, ensuring that each component is executed only after all its dependencies have completed.
-During execution, the manager initializes each component, validates pre- and post-conditions, measures execution times, and collects component outputs and plots. It can execute all components at once or step through them individually, while maintaining detailed execution reports for each component.
+The Pipeline Manager is responsible for executing the pipeline constructed by the Pipeline Builder. It uses the Pipeline Configuration to determine the execution order of components based on the directed acyclic graph (DAG) and ensures that each component runs only after all its dependencies have completed. In addition, it makes use of the Pipeline Input, which provides the concrete data required for each computation. During execution, the manager initializes components, validates pre- and post-conditions, measures initialization and execution times, and collects all resulting data and plots.
