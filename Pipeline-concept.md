@@ -10,7 +10,7 @@ A pipeline configuration defines the structure of a pipeline. Pipeline configura
 * `components`
 * `runs_for_component_execution_time_measurements`
 
-The `name` key provides a descriptive identifier for the pipeline run. The `supported_program_version` specifies which version of the software the configuration is compatible with. The `components` key defines the pipeline structure as a directed acyclic graph (DAG), including all components, their execution order, and dependencies. Finally, `runs_for_component_execution_time_measurements` indicates whether components should be executed multiple times to measure execution time. For concrete examples of pipeline configurations, see the [Research]() section.
+The `name` key provides a descriptive identifier for the pipeline run. The `supported_program_version` specifies which version of the software the configuration is compatible with. The `components` key defines the pipeline structure as a directed acyclic graph (DAG), including all components, their execution order, and dependencies. Finally, `runs_for_component_execution_time_measurements` indicates whether components should be executed multiple times to measure execution time. For concrete examples of pipeline configurations, see the [Research](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research) section.
 
 
 
