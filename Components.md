@@ -1,3 +1,7 @@
+All components described below form the building blocks of the pipeline.
+The implementation is structured around a directed acyclic graph (DAG), where each node represents a computational component performing a specific stage of the interpolation or analysis process. 
+Together, these components define the data flow and execution order, from input preparation and node generation to interpolation, evaluation, and plotting.
+
 # input_components
 
 The input components in our program are the following:
