@@ -26,6 +26,7 @@ The `data_type` key determines the numerical type used in all computations, `nod
 
 # Pipeline Builder
 
-
+The PipelineBuilder is responsible for building the pipeline’s internal structure based on the information provided in the PipelineConfiguration.
+It interprets the configuration’s component definitions and dependencies and creates the corresponding directed acyclic graph (DAG) of interconnected components.
 
 # Pipeline Manager
