@@ -67,3 +67,7 @@ The plotting components in our program are the following:
 * interpolant_evaluation_plot_component.py
 * interpolant_plot_component.py
 
+Plotting components generate visual representations of the pipeline’s results.
+They can produce plots for interpolants, interpolation errors (absolute or relative), round-off errors, or evaluation points, depending on the specific component.
+Each plot component reads the processed pipeline data and uses dedicated utility and configuration classes to standardize figure layout, labels, and styling.
+These components provide graphical insights into the numerical behavior of the interpolation methods, while leaving the underlying data unchanged.
