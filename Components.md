@@ -20,9 +20,9 @@ In doing so, they ensure that all subsequent components in the pipeline have acc
 # node_generators
 
 The node generators in our program are the following:
-* equidistant_node_generator.py
-* first_type_chebyshev_node.generator.py
-* second_type_chebyshev_node.generator.py
+* `equidistant_node_generator.py`
+* `first_type_chebyshev_node.generator.py`
+* `second_type_chebyshev_node.generator.py`
 
 Node generator components are responsible for creating the interpolation nodes that serve as the foundation for all subsequent numerical computations within the pipeline.
 Depending on the specific implementation, they generate either equidistant nodes or Chebyshev nodes of the first or second type across a user-defined interval.
