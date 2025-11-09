@@ -3,4 +3,4 @@ They are specified in the component's meta information and govern what the compo
 
 # component_meta_info
 
-For each component type listed in [Components](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Components)
+For each individual component x within a component type in [Components](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Components), there is a dedicated `x_component_meta_info.py` file that defines the constraints specific to that particular component.
