@@ -14,15 +14,6 @@ For each individual component x within a component type in [Components](https://
 The `attributes_modifying` field specifies which attributes of the PipelineData the component needs to modify, while `attributes_allowed_to_be_overridden` lists the attributes that can be overridden during execution. `pre_dynamic_constraints` define conditions that must be satisfied before the component runs, whereas `post_dynamic_constraints` ensure that the component's output meets certain requirements. `static_constraints` enforce rules independent of the pipeline data and `allow_multiple_executions_for_time_measurements` indicates whether the component can be executed multiple times to collect timing information.
 
 
-# post_dynamic_constraints
-
-These constraints ensure that the output produced by the component is valid and consistent with the pipeline's requirements. Specifically, they enforce that a given attribute in the output _PipelineData_:
-* exists either as a standard attribute or in the additional values,
-* is properly structured for downstream usage, and
-* matches the expected pipeline data type.
-
-This guarantees that components produce outputs that are compatible with subsequent stages of the pipeline.
-
 
 # pre_dynamic_constraints
 
@@ -31,6 +22,17 @@ These constraints ensure that certain conditions are met before a component is e
 * specified attributes exist in the _PipelineData_ or in its additional values and are properly structured for downstream usage.
 
 These checks prevent runtime errors and ensure that each component can safely perform its computation within the pipeline.
+
+
+
+# post_dynamic_constraints
+
+These constraints ensure that the output produced by the component is valid and consistent with the pipeline's requirements. Specifically, they enforce that a given attribute in the output _PipelineData_:
+* exists either as a standard attribute or in the additional values,
+* is properly structured for downstream usage, and
+* matches the expected pipeline data type.
+
+This guarantees that components produce outputs that are compatible with subsequent stages of the pipeline.
 
 
 # static_constraints
