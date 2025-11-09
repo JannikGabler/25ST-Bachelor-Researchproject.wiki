@@ -1,6 +1,6 @@
 * [Usage](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Usage)
 * [Internal functioning](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Internal-functioning)
-  * [Pipeline concept](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Pipeline-concept)
+  * [Pipeline Concept](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Pipeline-concept)
   * [Components](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Components)
   * [Constraints](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Constraints)
 * [Research](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research)
