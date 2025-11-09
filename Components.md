@@ -1,5 +1,5 @@
 All components described below form the building blocks of the pipeline.
-As described in [Pipeline concept]()The implementation is structured around a directed acyclic graph (DAG), where each node represents a computational component performing a specific stage of the interpolation or analysis process. 
+As described in [Pipeline concept](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Pipeline-concept), the implementation is structured around a directed acyclic graph (DAG), where each node represents a computational component performing a specific stage of the interpolation or analysis process. 
 Together, these components define the data flow and execution order, from input preparation and node generation to interpolation, evaluation, and plotting.
 
 # input_components
