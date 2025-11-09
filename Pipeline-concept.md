@@ -15,3 +15,11 @@ The `name` key provides a descriptive identifier for the pipeline run. The `supp
 
 
 # Pipeline Input
+
+
+
+# Pipeline Builder
+
+
+
+# Pipeline Manager
