@@ -1,5 +1,6 @@
 * [Usage](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Usage)
 * [Internal functioning](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Internal-functioning)
+  * [Components]()
 * [Research](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research)
   * [Research question 1](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-1)
     * [Sin function - float16](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-1-%E2%80%90-Sin-function-%E2%80%90-float16)
