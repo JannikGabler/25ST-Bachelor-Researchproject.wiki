@@ -16,6 +16,8 @@ The `name` key provides a descriptive identifier for the pipeline run. The `supp
 
 # Pipeline Input
 
+A pipeline input contains all the data used as input when executing the pipeline. The pipeline input works very similarly to the pipeline configuration.
+
 
 
 # Pipeline Builder
