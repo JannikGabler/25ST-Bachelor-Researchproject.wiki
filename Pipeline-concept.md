@@ -2,5 +2,5 @@
 
 # Pipeline Configuration
 
-A pipeline configuration defines the structure of a pipeline. Pipeline configurations are loaded from `.ini` files, which specify the components to be executed, their dependencies, and additional execution parameters.
+A pipeline configuration defines the structure of a pipeline. Pipeline configurations are loaded from `.ini` files, which specify the components in the pipeline to be executed, their dependencies, and additional execution parameters.
 
