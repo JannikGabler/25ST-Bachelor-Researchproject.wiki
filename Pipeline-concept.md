@@ -21,7 +21,7 @@ A pipeline input contains all the data used as input when executing the pipeline
 * `node_count`
 * `interpolation_interval`
 
-The `data_type` key determines the numerical type used in all computations, `node_count` sets the number of interpolation nodes to be generated, and `interpolation_interval` defines the range over which these nodes are distributed.
+The `data_type` key determines the numerical type used in all computations, `node_count` sets the number of interpolation nodes to be generated, and `interpolation_interval` defines the range over which these nodes are distributed. For concrete examples of pipeline inputs, see the [Research](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research) section.
 
 
 # Pipeline Builder
