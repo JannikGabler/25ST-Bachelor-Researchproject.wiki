@@ -1,6 +1,6 @@
 # input_components
 
-The input components in our program are the following components:
+The input components in our program are the following:
 * base_input_pipeline_component.py
 * function_callable_input_component.py
 * function_expression_input_component.py
@@ -22,7 +22,7 @@ The node generators in our program are the following:
 
 Node generator components are responsible for creating the interpolation nodes that serve as the foundation for all subsequent numerical computations within the pipeline.
 Depending on the specific implementation, they generate either equidistant nodes or Chebyshev nodes of the first or second type across a user-defined interval.
-Each generator uses compiled JAX functions to efficiently compute and store these nodes in the shared pipeline data structure, ensuring consistent data types for later interpolation and evaluation steps.
+Each generator stores these nodes in the shared pipeline data structure, ensuring consistent data types for later interpolation and evaluation steps.
 
 
 
@@ -40,3 +40,30 @@ Interpolation core components form the computational heart of the pipeline.
 Their main responsibility is to construct the actual interpolant based on the nodes and function values provided by earlier components.
 Each interpolation core implements a specific interpolation method — such as Newton, Aitken–Neville, or Barycentric interpolation — and computes the corresponding coefficients or weights.
 The resulting interpolant objects are then attached to the shared pipeline data, enabling later components to perform further different steps.
+
+
+
+# evaluation_components
+
+The evaluation components in our program are the following:
+* aitken_neville_evaluator.py
+* interpolant_evaluator.py
+* interpolation_values_evaluator.py
+
+Evaluation components are responsible for computing numerical values from functions and interpolants within the pipeline.
+They take the interpolants or original functions produced by preceding components and evaluate them at specified nodes or arbitrary evaluation points.
+Depending on the specific evaluator type, these components can compute interpolation values, interpolant evaluations, or Aitken–Neville-specific results.
+The computed values are then written back into the shared pipeline data, making them available for subsequent steps.
+
+
+
+# plotting_components
+
+The plotting components in our program are the following:
+* absolute_error_plot_component.py
+* absolute_round_off_error_plot_component.py
+* relative_error_plot_component.py
+* relative_round_off_error_plot_component.py
+* interpolant_evaluation_plot_component.py
+* interpolant_plot_component.py
+
