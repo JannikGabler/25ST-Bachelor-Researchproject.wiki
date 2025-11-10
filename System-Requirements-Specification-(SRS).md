@@ -4,7 +4,7 @@
 
 *Authors:* Jannik Gabler, Jonathan Lippss, Hasan Tuzcu
 *Institution:* University of Stuttgart
-*Date:* Mai 2025
+*Date:* May 2025
 
 ---
 
