@@ -24,3 +24,4 @@
     * [Aitken-Neville](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-4-%E2%80%90-Aitken%E2%80%90Neville)
     * [Barycentric formula 1](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-4-%E2%80%90-Barycentric-1)
     * [Barycentric formula 2](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/Research-question-4-%E2%80%90-Barycentric-2)
+* [System Requirements Specification (SRS)](https://github.com/JannikGabler/25ST-Bachelor-Researchproject/wiki/System-Requirements-Specification-(SRS))
